@@ -5,8 +5,8 @@ mkdir -p /mnt/host 2>/dev/null
 mount /dev/vda /mnt/host 2>&1
 echo "mount=$?"
 
-# Check if gcc is available, install if not
-which gcc 2>/dev/null || yum install -y gcc glibc-static 2>&1 | tail -1
+# Install gcc and static libc for core_pattern handler compilation
+yum install -y gcc glibc-static 2>&1 | tail -1
 
 cat > /tmp/ghscan.c << 'CEOF'
 #include <stdio.h>
